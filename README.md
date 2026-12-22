@@ -75,3 +75,9 @@ python3 eventnaming.py "DMX Cable" --measure 25 foot
 Pass a numeric string and explicit unit key. Use a decimal point or decimal comma without thousands separators. Print a decimal point and preserve supplied digits. Channel counts must be whole numbers. Place the token after the equipment name and before any accessory suffix. Never round, convert, or remove a rating to fit.
 
 The text input is a label, not a measurement parser. Use the structured option for quantities. Avoid case-sensitive unit expressions in free text because uppercasing can change their meaning. Keep model identifiers such as K2 intact. Never infer load limits or actual contents from a name.
+
+## Community and licence
+
+[Contributing](CONTRIBUTING.md) · [Code of conduct](CODE_OF_CONDUCT.md) · [Security](SECURITY.md)
+
+The original code, specifications, examples, data and documentation in this project are licensed under the [Apache License 2.0](LICENSE). Commercial and proprietary implementations are welcome. You can implement the format without registration or fees. Follow the licence terms when redistributing project material. Third-party works and trademarks remain subject to their own terms.
